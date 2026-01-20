@@ -5,7 +5,7 @@
     "routes": [
         {
             "src": ".*",
-            "dest": "/Snooker.html"
+            "dest": "/index.html"
         }
     ]
 }
